@@ -1,0 +1,19 @@
+skills:
+  jira-helper:
+    versions:
+      "0.3.1":
+        path: skills/jira-helper
+        status: stable
+        owner: dev-platform-team
+  git-safe:
+    versions:
+      "1.2.0":
+        path: skills/git-safe
+        status: stable
+        owner: dev-platform-team
+  maven-runner:
+    versions:
+      "0.8.0":
+        path: skills/maven-runner
+        status: experimental
+        owner: build-platform-team

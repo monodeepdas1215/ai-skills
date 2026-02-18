@@ -1,0 +1,9 @@
+name: maven-runner
+version: 0.8.0
+description: Maven execution helper
+compatible_agents:
+  - "cline >=1.8.0"
+dependencies:
+  - "git-safe >=1.2.0"
+status: experimental
+owner: build-platform-team

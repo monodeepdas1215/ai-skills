@@ -1,0 +1,8 @@
+name: jira-helper
+version: 0.3.1
+description: Jira helper primitives
+compatible_agents:
+  - "cline >=1.8.0"
+dependencies: []
+status: stable
+owner: dev-platform-team

@@ -1,0 +1,20 @@
+[project]
+name = "ai-skills"
+version = "0.1.0"
+description = "Internal AI skills manager for Cline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "PyYAML>=6.0",
+]
+
+[project.scripts]
+ai-skills = "ai_skills.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ai_skills*"]

@@ -1,0 +1,9 @@
+name: git-safe
+version: 1.2.0
+description: Safe git automation layer
+compatible_agents:
+  - "cline >=1.8.0"
+dependencies:
+  - "jira-helper >=0.3.0"
+status: stable
+owner: dev-platform-team
